@@ -1,0 +1,8 @@
+# Core model/inference
+numpy==1.26.4
+torch==2.5.1
+# For GPU (tested): pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu121
+# For rebuilding the external semantic prior only:
+transformers==4.46.3
+safetensors>=0.4.1
+huggingface-hub==0.36.2

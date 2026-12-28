@@ -1,0 +1,20 @@
+{
+  "source": "Bencaodian open seed data",
+  "url": "https://bencaodian.org/zh/about/data/",
+  "download": [
+    "https://bencaodian.org/data/v1/herbs.json",
+    "https://bencaodian.org/data/v1/formulas.json"
+  ],
+  "license": "CC BY-SA 4.0 (as stated by Bencaodian open data page)",
+  "herbs_total": 365,
+  "matched_official_herbs": 328,
+  "text_fields": [
+    "actions.zh",
+    "indications.zh",
+    "classical_references.passage",
+    "description_zh",
+    "pharmacology.modern_clinical_uses.indication_zh",
+    "processing_methods.effect"
+  ],
+  "no_prescription_records_used_for_features": true
+}

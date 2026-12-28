@@ -1,0 +1,40 @@
+{
+  "schema": "herb2026.public_repository_audit.v1",
+  "final_method": "independent external herb-monograph semantic prior fused with full-data neural ensemble log-probability ranking",
+  "external_source": {
+    "name": "Bencaodian Open Data",
+    "homepage": "https://bencaodian.org/zh/about/data/",
+    "license_declared_by_source": "CC BY-SA 4.0",
+    "attribution": "本草典编辑部 / Bencaodian Editorial",
+    "used_fields": [
+      "actions.zh",
+      "indications.zh",
+      "classical_references.passage",
+      "description_zh",
+      "pharmacology.modern_clinical_uses.indication_zh",
+      "processing_methods.effect"
+    ],
+    "external_prescription_records_used": false,
+    "external_formulas_used_as_features": false,
+    "test_answers_or_network_matching_used": false
+  },
+  "generic_pretrained_embedding_model": {
+    "name": "BAAI/bge-small-zh-v1.5",
+    "used_for": "encoding Chinese symptom names and independent herb monograph phrases; weights not redistributed"
+  },
+  "course_official_data_redistributed": false,
+  "personal_information_included": false,
+  "files_sha256": {
+    "README.md": "816d4e4c85b7aab9de8012f6f72d1b0946154465edc280cb5d524d22ebffe016",
+    "LICENSE": "c38011ac5f7d36d52be7d93a2bbb9e770722b7137fef63ca7b15d52136ee8765",
+    "requirements.txt": "d0becd19ef07752fdf45a4aecced4db46ca783eb511589ef8fddaa7b0d8d6dc0",
+    "artifacts/submission.csv": "4cf83e534d830849d9c45071bdf35dc77abf5c09ffc124657b99c74545de1473",
+    "artifacts/base_neural_probability.npy": "7707f9f169b7906d28c6cc5c834776b02dd74bc1dc3e46377dd532c068f5c914",
+    "external/bencaodian/herbs.json": "5773a762c92b2ae3ce9bfb7d60d529e636bf86fad0ae165ad825be479f446276",
+    "external/bencaodian/knowledge_scores.npz": "d9ec879c04016912cfd80127d47db4ff8770b10bc9a2769ad24d674885801690",
+    "code/predict_external.py": "dfea089131881d8bd180a3a6019a34a83875b0fa2903ebd0b9129873ead670fd",
+    "code/build_external_prior.py": "7e136c5da9fc84f5d684f13cf5aa5873612f689fcccd3fb6caa6933e687a66af",
+    "code/train_final.py": "3986151ed7fcac503a4be2e4b5487e31cd3530e041e9b4392c8728e291042cd7",
+    "configs/final_plan.json": "1c639dcc3b1a01639d689995b4a4ecd7ba6e26e703426fe30cf9d75ed6d6255a"
+  }
+}

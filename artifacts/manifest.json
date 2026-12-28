@@ -1,0 +1,16 @@
+{
+  "name": "candidate05_external_bencaodian",
+  "sha256": "4cf83e534d830849d9c45071bdf35dc77abf5c09ffc124657b99c74545de1473",
+  "method": "proven ensemble log-probability + independent external Bencaodian herb-indication semantic prior",
+  "external_source": "Bencaodian CC BY-SA 4.0 seed herb monographs; 365 entries, 328 exact official herb names; no prescription records used as features",
+  "weights": {
+    "E_max": 0.03,
+    "E_ind": 0.07,
+    "E_exact": 0.003
+  },
+  "tail_validation_old_analog": 0.23417803864748027,
+  "tail_validation_external_fusion": 0.23556,
+  "changed_rows_vs_old": 2526,
+  "test_labels_used": false,
+  "external_prior_sha256": "d9ec879c04016912cfd80127d47db4ff8770b10bc9a2769ad24d674885801690"
+}
